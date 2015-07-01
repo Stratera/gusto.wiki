@@ -1,1 +1,1 @@
-whatever you do, do it with gusto.
+do it with gusto.
